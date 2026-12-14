@@ -136,4 +136,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3702-maximum-subarray-with-equal-products](https://github.com/vaibhcodes/Leetcode/tree/master/3702-maximum-subarray-with-equal-products) |
+## Depth-First Search
+|  |
+| ------- |
+| [0871-keys-and-rooms](https://github.com/vaibhcodes/Leetcode/tree/master/0871-keys-and-rooms) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0871-keys-and-rooms](https://github.com/vaibhcodes/Leetcode/tree/master/0871-keys-and-rooms) |
+## Graph Theory
+|  |
+| ------- |
+| [0871-keys-and-rooms](https://github.com/vaibhcodes/Leetcode/tree/master/0871-keys-and-rooms) |
 <!---LeetCode Topics End-->

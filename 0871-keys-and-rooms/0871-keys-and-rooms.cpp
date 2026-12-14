@@ -13,10 +13,10 @@ public:
             int room= q.front();
             q.pop();
 
-            for(int key : rooms[room]){
-                if (!visited[key]){
-                    visited[key] = true;
-                    q.push(key);
+            for(int neigh : rooms[room]){
+                if (!visited[neigh]){
+                    visited[neigh] = true;
+                    q.push(neigh);
                     count++;
                 }   
             }

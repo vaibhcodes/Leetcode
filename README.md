@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vaibhcodes/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/vaibhcodes/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/vaibhcodes/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhcodes/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -72,12 +73,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2361-calculate-digit-sum-of-a-string](https://github.com/vaibhcodes/Leetcode/tree/master/2361-calculate-digit-sum-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vaibhcodes/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3174-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/vaibhcodes/Leetcode/tree/master/3174-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhcodes/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
 | ------- |
 | [0179-largest-number](https://github.com/vaibhcodes/Leetcode/tree/master/0179-largest-number) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/vaibhcodes/Leetcode/tree/master/2706-minimum-score-by-changing-two-elements) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/vaibhcodes/Leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhcodes/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -98,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/vaibhcodes/Leetcode/tree/master/0179-largest-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/vaibhcodes/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/vaibhcodes/Leetcode/tree/master/2706-minimum-score-by-changing-two-elements) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhcodes/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -155,4 +159,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0463-island-perimeter](https://github.com/vaibhcodes/Leetcode/tree/master/0463-island-perimeter) |
+## Counting
+|  |
+| ------- |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vaibhcodes/Leetcode/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
